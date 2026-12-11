@@ -10,6 +10,9 @@ Der Ordner Node-Red enthält alle Flows der Erdbeerfarm. Der Stand hier im Repo 
 
 ### controller_temperatur.json
 
+Der Controllerflow verwendet zwei Exec-Nodes um über 'vcgencmd measure_temp' und 'vcgencmd measure_volts' Daten vom Raspberry Pi anzuzeigen und via MQTT zu publizieren.
+
+
 ### pumpen_flow.json
 
 ### reihe_1_flow.json
